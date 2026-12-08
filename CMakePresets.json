@@ -1,0 +1,18 @@
+{
+  "version": 9,
+  "cmakeMinimumRequired": { "major": 3, "minor": 31, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "phone",
+      "displayName": "zuzu-phone, Raspberry Pi 4 AArch32",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+        "ZUZU_ARCH": "arm",
+        "ZUZU_BOARD": "rpi4"
+      }
+    }
+  ],
+  "buildPresets": [{ "name": "phone", "configurePreset": "phone" }]
+}

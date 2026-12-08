@@ -1,4 +1,3 @@
-[submodule "zuzu"]
-	path = zuzu
-	url = https://github.com/kagantmr/zuzu.git
-	branch = devel/zuzu-v2.0-prowl
+[submodule "zuzuos"]
+	path = zuzuos
+	url = https://github.com/kagantmr/zuzuos.git

@@ -1,9 +1,9 @@
 #include "bcm2711gpiodrv.h"
-#include <dev/protocols/devm.h>
+#include <dev/devm.h>
 #include <dev/protocols/gpio.h>
 #include <string.h>
 #include <util/log.h>
-#include <util/msg.h>
+#include <zuzu/msg.h>
 #include <zuzu/service.h>
 #include <zuzu/zuzu.h>
 
